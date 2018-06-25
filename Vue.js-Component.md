@@ -7,5 +7,12 @@
 Vue.component('todo-item', {
   template: '<li>할일 항목 하나입니다.</li>'
 })
+
+<ol>
+  <!-- todo-item 컴포넌트의 인스턴스 만들기 -->
+  <todo-item></todo-item>
+</ol>
 ```
+
+
 
