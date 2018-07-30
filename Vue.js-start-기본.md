@@ -29,3 +29,27 @@ var app = new Vue({
 ```
 
 3. vue는 또한 양식에 대한 입력과 앱 상태를 양방향으로 바인딩하는 v-model디렉티브를 제공합니다.
+
+
+##사용자 입력핸들링
+
+사용자가 앱과 상호 작용할 수 있게하기 위해 우리는 v-on 디렉티브를 사용하여 Vue인스턴스에 메소드 호출하는 이벤트리스너를 첨부 할 수 있습니다.`
+
+```javascript
+<div id="app-5">
+  <p>{{ message }}</p>
+  <button v-on:click="reverseMessage">메시지 뒤집기</button>
+</div>
+
+var app5 = new Vue({
+  el: '#app-5',
+  data: {
+    message: '안녕하세요! Vue.js!'
+  },
+  methods: {
+    reverseMessage: function () {
+      this.message = this.message.split('').reverse().join('')
+    }
+  }
+})
+```
