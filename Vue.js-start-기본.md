@@ -53,3 +53,21 @@ var app5 = new Vue({
   }
 })
 ```
+이 메소드에서 우리는 단순히 DOM을 건드리지 않고 앱의 상태를 업데이트 합니다.<br />
+Vue는 또한 양식에 대한 입력과 앱 상태를 양방향으로 바인딩하는 v-model디렉티브를 제공합니다.<br />
+```javascript
+<div id="app-6">
+  <p>{{ message }}</p>
+  <input v-model="message">
+</div>
+
+var app6 = new Vue({
+  el: '#app-6',
+  data: {
+    message: '안녕하세요 Vue!'
+  }
+})
+
+```
+
+
